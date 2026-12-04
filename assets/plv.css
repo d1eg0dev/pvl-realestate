@@ -241,3 +241,15 @@ main h2{font-size:clamp(2.2rem,4.6vw,3.6rem);max-width:18ch}
   .catalog .card:last-child:nth-child(4n+1){grid-column:1/-1}
   .catalog .card:last-child:nth-child(4n+1) .card-img{aspect-ratio:21/9}
 }
+
+/* ===== v3: regreso al sitio principal ===== */
+/* El logo y "Home" salen del subdominio hacia pacificluxuryvillas.com.
+   "All properties" sigue llevando al índice de ventas. */
+.nav-links .home-link{color:var(--coral)}
+.nav-links .home-link:hover{color:var(--white)}
+.nav-links a{white-space:nowrap}
+@media(max-width:760px){
+  .nav-links{gap:14px;font-size:12.5px}
+  .nav .mark{width:112px;height:34px}
+  .lang button{padding:3px 8px}
+}
